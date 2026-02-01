@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOL PULSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="pulse"></canvas>
+
+  <div class="header">
+    <div class="price-row">
+      <span class="sol-logo">
+        <svg viewBox="0 0 397.7 311.7" xmlns="http://www.w3.org/2000/svg">
+          <path fill="#ffffff" d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1l62.7-62.7z"/>
+          <path fill="#ffffff" d="M64.6 3.8C67.1 1.4 70.4 0 73.8 0h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1L64.6 3.8z"/>
+          <path fill="#ffffff" d="M333.1 120.1c-2.4-2.4-5.7-3.8-9.2-3.8H6.5c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h317.4c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z"/>
+        </svg>
+      </span>
+      <span class="label">SOL</span>
+      <span class="price" id="price-slot"></span>
+      <span class="change" id="change">--</span>
+    </div>
+    <div class="stats-row">
+      <div class="stat">
+        <span class="stat-value" id="tps">--</span>
+        <span class="stat-label">TPS</span>
+      </div>
+      <div class="stat heartbeat">
+        <span class="stat-value" id="bpm">60</span>
+        <span class="stat-label">BPM</span>
+      </div>
+      <div class="stat status-stat">
+        <span class="stat-value" id="status">connecting</span>
+        <span class="stat-label">STATUS</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
